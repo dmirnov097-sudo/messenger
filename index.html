@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💬 Messenger - Real-time Chat App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">💬 Messenger</div>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#tech">Tech</a>
+                <a href="https://github.com/dmirnov097-sudo/messenger" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Real-time Messaging Made Simple</h1>
+                <p>Chat with friends instantly. Built with Node.js, React & Socket.io</p>
+                <div class="cta-buttons">
+                    <a href="https://github.com/dmirnov097-sudo/messenger" class="btn btn-primary">View on GitHub</a>
+                    <a href="#features" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="chat-demo">
+                    <div class="chat-bubble chat-received">Hey! How are you? 👋</div>
+                    <div class="chat-bubble chat-sent">I'm great! Thanks for asking 😊</div>
+                    <div class="chat-bubble chat-received">Let's catch up soon!</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Real-time Messaging</h3>
+                    <p>Send and receive messages instantly with WebSocket technology</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔐</div>
+                    <h3>Secure Authentication</h3>
+                    <p>JWT-based authentication with bcrypt password hashing</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3>Group Chats</h3>
+                    <p>Create group conversations and chat with multiple users</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🟢</div>
+                    <h3>Online Status</h3>
+                    <p>See who's online and available in real-time</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Responsive Design</h3>
+                    <p>Works perfectly on desktop, tablet, and mobile devices</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⌨️</div>
+                    <h3>Typing Indicator</h3>
+                    <p>See when someone is typing in real-time</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tech" class="tech-stack">
+        <div class="container">
+            <h2>Technology Stack</h2>
+            <div class="tech-grid">
+                <div class="tech-item">
+                    <h4>Backend</h4>
+                    <ul>
+                        <li>✓ Node.js + Express</li>
+                        <li>✓ Socket.io</li>
+                        <li>✓ PostgreSQL</li>
+                        <li>✓ JWT + bcrypt</li>
+                    </ul>
+                </div>
+                <div class="tech-item">
+                    <h4>Frontend</h4>
+                    <ul>
+                        <li>✓ React 18</li>
+                        <li>✓ Socket.io Client</li>
+                        <li>✓ CSS3 Animations</li>
+                        <li>✓ Responsive Design</li>
+                    </ul>
+                </div>
+                <div class="tech-item">
+                    <h4>Database</h4>
+                    <ul>
+                        <li>✓ PostgreSQL</li>
+                        <li>✓ Users Table</li>
+                        <li>✓ Chats & Messages</li>
+                        <li>✓ Chat Members</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="setup">
+        <div class="container">
+            <h2>Quick Start</h2>
+            <div class="code-block">
+                <pre><code>git clone https://github.com/dmirnov097-sudo/messenger.git
+cd messenger
+
+# Backend
+npm install
+npm start
+
+# Frontend (in another terminal)
+cd client
+npm install
+npm start
+
+# Open http://localhost:3000</code></pre>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <div class="container">
+            <h2>Features Showcase</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="preview-box login-preview">
+                        <div class="preview-title">🔐 Login Screen</div>
+                        <p>Secure authentication with email and password</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="preview-box chat-preview">
+                        <div class="preview-title">💬 Chat Interface</div>
+                        <p>Real-time messaging with online users</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="preview-box users-preview">
+                        <div class="preview-title">👥 User List</div>
+                        <p>See online users and start new chats</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-detailed">
+        <div class="container">
+            <h2>What You Can Do</h2>
+            <div class="features-two-col">
+                <div class="feature-column">
+                    <h3>Authentication</h3>
+                    <ul>
+                        <li>✓ Sign up with username, email & password</li>
+                        <li>✓ Secure login with JWT tokens</li>
+                        <li>✓ Session persistence</li>
+                        <li>✓ Password hashing with bcrypt</li>
+                    </ul>
+                </div>
+                <div class="feature-column">
+                    <h3>Messaging</h3>
+                    <ul>
+                        <li>✓ Create private & group chats</li>
+                        <li>✓ Send & receive messages instantly</li>
+                        <li>✓ See message timestamps</li>
+                        <li>✓ Typing status indicators</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Messenger App | Built with ❤️ by <a href="https://github.com/dmirnov097-sudo">dmirnov097-sudo</a></p>
+            <div class="social-links">
+                <a href="https://github.com/dmirnov097-sudo/messenger" target="_blank">GitHub Repository</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
